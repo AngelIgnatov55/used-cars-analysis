@@ -67,6 +67,18 @@ The project follows these main stages:
 - Scikit-learn
 - Jupyter Notebook
 
+## How to Run the Project
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AngelIgnatov55/used-cars-analysis.git
+2.Navigate to the project directory: cd used-cars-analysis
+3.Install the required dependencies: pip install -r requirements.txt
+4.Launch Jupyter Notebook: jupyter notebook
+5.Open notebooks/02_data_exploration.ipynb and run the cells.
+Note: Download the datasets from the sources listed above and place them in the appropriate data/raw/ directory before running the notebook.
+
+
 ## Limitations
 
 The datasets may represent different markets, vehicle years, conditions, and specifications. Comparisons should therefore be interpreted cautiously.
